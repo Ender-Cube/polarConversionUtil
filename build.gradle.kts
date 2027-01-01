@@ -16,7 +16,7 @@ dependencies {
     implementation("net.minestom:minestom:2026.10.07-26.2")
 
     // Polar world lib
-    implementation("dev.hollowcube:polar:1.16.1")
+    implementation("dev.hollowcube:polar:1.17.1")
 
     // Guava https://github.com/google/guava
     implementation("com.google.guava:guava:33.8.0-jre")
